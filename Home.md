@@ -1,6 +1,3 @@
-<<<<<<< HEAD
-Welcome to the sv-unframe wiki!
-=======
 # Welcome to Unframe
 
 ## Why This Matters
@@ -16,6 +13,7 @@ We live in an age of sophisticated persuasion. Every day, we're exposed to caref
 Unframe is a daily critical thinking practice tool that helps you develop immunity to manipulation by training you to recognize persuasive techniques in historical materials. Think of it as Duolingo for propaganda literacy.
 
 Each day, you'll:
+
 - View a piece of historical content (ads, posters, speeches from 1920s-1960s)
 - Identify the persuasion techniques being used
 - Get immediate feedback with explanations
@@ -32,20 +30,20 @@ By practicing on historical materials, you build the mental muscles to spot thes
 
 ## What You'll Gain
 
-| Benefit | Impact |
-|---------|--------|
-| **Pattern Recognition** | Spot persuasion techniques automatically, even in subtle forms |
-| **Emotional Distance** | Practice on historical content builds skills without triggering today's tribal responses |
-| **Informed Skepticism** | Question messages without becoming cynically paranoid |
-| **Better Decisions** | Make choices based on substance rather than manipulation |
+| Benefit                 | Impact                                                                                   |
+| ----------------------- | ---------------------------------------------------------------------------------------- |
+| **Pattern Recognition** | Spot persuasion techniques automatically, even in subtle forms                           |
+| **Emotional Distance**  | Practice on historical content builds skills without triggering today's tribal responses |
+| **Informed Skepticism** | Question messages without becoming cynically paranoid                                    |
+| **Better Decisions**    | Make choices based on substance rather than manipulation                                 |
 
 ## Project Documentation
 
-| Page | Description |
-|------|-------------|
+| Page                                     | Description                                  |
+| ---------------------------------------- | -------------------------------------------- |
 | [[20251118130446\|Features & MVP Scope]] | What we're building and development timeline |
-| [[20251118130537\|Tech Stack]] | Technology choices and architecture |
-| [[20251118131024\|Content Strategy]] | Content curation approach and sources |
+| [[20251118130537\|Tech Stack]]           | Technology choices and architecture          |
+| [[20251118131024\|Content Strategy]]     | Content curation approach and sources        |
 
 ## The Mission
 
@@ -55,5 +53,4 @@ Our bet: If you can recognize how people manipulated minds in the 1920s, you'll 
 
 ---
 
-*Start building your propaganda immunity, one daily challenge at a time.*
->>>>>>> 2633b9b ([nb] Initialize)
+_Start building your propaganda immunity, one daily challenge at a time._
